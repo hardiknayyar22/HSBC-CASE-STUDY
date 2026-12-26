@@ -1,0 +1,51 @@
+transaction_id,customer_id,customer_name,account_number,branch_name,account_type,transaction_type,transaction_amount,transaction_date,transaction_channel,transaction_status
+TXN0001,CUST0001,Priya Singh,1000000001,Mumbai,Current,Debit,875,12/2/2026,UPI,Success
+TXN0002,CUST0002,Rahul Verma,1000000002,Noida,Savings,Credit,1000,12/3/2026,Online,Pending
+TXN0003,CUST0003,,1000000003,Pune,Current,Debit,1125,12/4/2026,Branch,Failed
+TXN0004,CUST0004,Rohan Mehta,1000000004,Bengaluru,Savings,Credit,1250,12/5/2026,ATM,Success
+TXN0005,CUST0005,Amit Sharma,1000000005,Delhi,Current,Debit,-500,12/6/2026,UPI,Success
+TXN0006,CUST0006,Priya Singh,1000000006,Mumbai,Savings,Credit,1500,12/7/2026,Online,Pending
+TXN0007,CUST0007,Rahul Verma,1000000007,Noida,Current,Debit,abc,12/8/2026,Branch,Failed
+TXN0008,CUST0008,Neha Gupta,1000000008,Pune,Savings,Credit,1750,12/9/2026,ATM,Success
+TXN0009,CUST0009,Rohan Mehta,1000000009,Bengaluru,Current,Debit,1875,31/02/2026,UPI,Success
+TXN0010,CUST0010,Amit Sharma,1000000010,Delhi,Savings,Credit,2000,12/11/2026,Online,Pending
+TXN0011,CUST0011,Priya Singh,1000000011,Mumbai,Loan,Debit,2125,12/12/2026,Branch,Failed
+TXN0012,CUST0012,Rahul Verma,1000000012,Noida,Savings,Credit,2250,12/13/2026,ATM,Success
+TXN0013,CUST0013,Neha Gupta,1000000013,Pune,Current,Transfer,2375,12/14/2026,UPI,Success
+TXN0014,CUST0014,Rohan Mehta,1000000014,Bengaluru,Savings,Credit,2500,12/15/2026,Online,Pending
+TXN0015,CUST0015,Amit Sharma,12345,Delhi,Current,Debit,2625,12/16/2026,Branch,Failed
+TXN0016,CUST0016,Priya Singh,1000000016,Mumbai,Savings,Credit,2750,12/17/2026,ATM,Success
+TXN0017,,Rahul Verma,1000000017,Noida,Current,Debit,2875,12/18/2026,UPI,Success
+TXN0018,CUST0018,Neha Gupta,1000000018,Pune,Savings,Credit,3000,12/19/2026,Online,Pending
+TXN0019,CUST0019,Rohan Mehta,1000000019,Bengaluru,Current,Debit,3125,12/1/2026,CashApp,Failed
+TXN0020,CUST0020,Amit Sharma,1000000020,Delhi,Savings,Credit,3250,12/2/2026,ATM,Success
+TXN0021,CUST0021,Priya Singh,1000000021,Mumbai,Current,Debit,3375,12/3/2026,UPI,Unknown
+TXN0022,CUST0022,Rahul Verma,1000000022,Noida,Savings,Credit,3500,12/4/2026,Online,Pending
+TXN0023,CUST0023,Neha Gupta,1000000023,Pune,Current,Debit,0,12/5/2026,Branch,Failed
+TXN0024,CUST0024,Rohan Mehta,1000000024,Bengaluru,Savings,Credit,3750,12/6/2026,ATM,Success
+TXN0025,CUST0025,Amit Sharma,1000000025,Delhi,Current,Debit,,12/7/2026,UPI,Success
+TXN0026,CUST0026,Priya Singh,1000000026,Mumbai,Savings,Credit,4000,12/8/2026,Online,Pending
+TXN0027,CUST0027,Rahul Verma,1000000027,Noida,Current,Debit,4125,,Branch,Failed
+TXN0028,CUST0028,Neha Gupta,1000000028,Pune,Savings,Credit,4250,12/10/2026,ATM,Success
+TXN0029,CUST0029,Rohan Mehta,,Bengaluru,Current,Debit,4375,12/11/2026,UPI,Success
+TXN0030,CUST0030,Amit Sharma,1000000030,Delhi,Savings,Credit,4500,12/12/2026,Online,Pending
+TXN0031,CUST0031,Priya Singh,1000000031,,Current,Debit,4625,12/13/2026,Branch,Failed
+TXN0032,CUST0032,Rahul Verma,1000000032,Noida,Savings,Credit,4750,12/14/2026,ATM,Success
+TXN0033,CUST0033,  amit sharma  ,1000000033,Pune, savings , CREDIT ,4875,12/15/2026, upi , success 
+TXN0034,CUST0034,Rohan Mehta,1000000034,Bengaluru,Savings,Credit,5000,12/16/2026,Online,Pending
+TXN0035,CUST0035,Amit Sharma,1000000035,Delhi,Current,Debit,5125,15/12/2026,Branch,Failed
+TXN0036,CUST0036,Priya Singh,1000000036,Mumbai,Savings,Credit,5250,12/18/2026,ATM,Success
+TXN0037,CUST0037,Rahul Verma,1000000037,Noida,Current,Debit,5375,12/16/2026,UPI,Success
+TXN0038,CUST0038,Neha Gupta,1000000038,Pune,Savings,Credit,5500,12/1/2026,Online,Pending
+TXN0039,CUST0039,Rohan Mehta,1000000039,Bengaluru,Current,Debit,"12,500.50",12/2/2026,Branch,Failed
+TXN0040,CUST0040,Amit Sharma,1000000040,Delhi,Savings,Credit,5750,12/3/2026,ATM,Success
+TXN0041,CUST0041,Priya Singh,1000000041, mumbai ,CURRENT,Debit,5875,12/4/2026,UPI,Success
+TXN0042,CUST0042,Rahul Verma,1000000042,Noida,Savings,Credit,6000,12/5/2026,Online,Pending
+TXN0042,CUST0043,Neha Gupta,1000000043,Pune,Current,Debit,6125,12/6/2026,Branch,Failed
+TXN0044,CUST0044,Rohan Mehta,1000000044,Bengaluru,Savings,Credit,6250,12/7/2026,ATM,Success
+,CUST0045,Amit Sharma,1000000045,Delhi,Current,Debit,6375,12/8/2026,UPI,Success
+TXN0046,CUST0046,Priya Singh,1000000046,Mumbai,Savings,Credit,6500,12/9/2026,Online,Pending
+TXN0047,CUST0047,Rahul Verma,1000000047,Noida,Current,Debit,6625,12/10/2026,Branch,
+TXN0048,CUST0048,Neha Gupta,1000000048,Pune,Savings,Credit,6750,12/11/2026,ATM,Success
+TXN0049,CUST0049,Rohan Mehta,1000000049,Bengaluru,Current,Debit,6875,12/12/2026, online ,Success
+TXN0048,CUST0048,Neha Gupta,1000000048,Pune,Savings,Credit,6750,12/11/2026,ATM,Success

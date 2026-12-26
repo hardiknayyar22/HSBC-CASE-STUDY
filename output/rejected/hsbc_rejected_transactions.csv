@@ -1,0 +1,18 @@
+transaction_id,customer_id,customer_name,account_number,branch_name,account_type,transaction_type,transaction_amount,transaction_date,transaction_channel,transaction_status,transaction_year,transaction_month,rejected_reason
+TXN0003,CUST0003,,1000000003,Pune,Current,Debit,1125.0,2026-12-04,Branch,Failed,2026.0,12.0,Missing customer name;
+TXN0005,CUST0005,Amit Sharma,1000000005,Delhi,Current,Debit,-500.0,2026-12-06,UPI,Success,2026.0,12.0,Invalid transaction amount;
+TXN0007,CUST0007,Rahul Verma,1000000007,Noida,Current,Debit,,2026-12-08,Branch,Failed,2026.0,12.0,Invalid transaction amount;
+TXN0009,CUST0009,Rohan Mehta,1000000009,Bengaluru,Current,Debit,1875.0,,UPI,Success,,,Invalid transaction date;
+TXN0015,CUST0015,Amit Sharma,12345,Delhi,Current,Debit,2625.0,2026-12-16,Branch,Failed,2026.0,12.0,Invalid account number;
+TXN0017,,Rahul Verma,1000000017,Noida,Current,Debit,2875.0,2026-12-18,UPI,Success,2026.0,12.0,Invalid customer ID;
+TXN0019,CUST0019,Rohan Mehta,1000000019,Bengaluru,Current,Debit,3125.0,2026-12-01,CashApp,Failed,2026.0,12.0,Invalid transaction channel;
+TXN0021,CUST0021,Priya Singh,1000000021,Mumbai,Current,Debit,3375.0,2026-12-03,UPI,Unknown,2026.0,12.0,Invalid transaction status;
+TXN0023,CUST0023,Neha Gupta,1000000023,Pune,Current,Debit,0.0,2026-12-05,Branch,Failed,2026.0,12.0,Invalid transaction amount;
+TXN0025,CUST0025,Amit Sharma,1000000025,Delhi,Current,Debit,,2026-12-07,UPI,Success,2026.0,12.0,Invalid transaction amount;
+TXN0027,CUST0027,Rahul Verma,1000000027,Noida,Current,Debit,4125.0,,Branch,Failed,,,Invalid transaction date;
+TXN0029,CUST0029,Rohan Mehta,,Bengaluru,Current,Debit,4375.0,2026-12-11,UPI,Success,2026.0,12.0,Invalid account number;
+TXN0031,CUST0031,Priya Singh,1000000031,,Current,Debit,4625.0,2026-12-13,Branch,Failed,2026.0,12.0,Missing branch name;
+TXN0042,CUST0043,Neha Gupta,1000000043,Pune,Current,Debit,6125.0,2026-12-06,Branch,Failed,2026.0,12.0,Duplicate transaction ID;
+,CUST0045,Amit Sharma,1000000045,Delhi,Current,Debit,6375.0,2026-12-08,UPI,Success,2026.0,12.0,Invalid transaction ID;
+TXN0047,CUST0047,Rahul Verma,1000000047,Noida,Current,Debit,6625.0,2026-12-10,Branch,,2026.0,12.0,Invalid transaction status;
+TXN0048,CUST0048,Neha Gupta,1000000048,Pune,Savings,Credit,6750.0,2026-12-11,ATM,Success,2026.0,12.0,Duplicate transaction ID;
